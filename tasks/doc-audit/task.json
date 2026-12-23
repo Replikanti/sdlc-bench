@@ -1,1 +1,1 @@
-{"id":"doc-audit","repo":"flat-cyborg","repo_path":"~/git/Replikanti/flat-cyborg","base_ref":"main","class":"doc-audit","timeout_s":420,"source":"three planted doc-vs-code drifts in CLAUDE.md (fake source file, broken doc reference, wrong command)"}
+{"id":"doc-audit","repo":"flat-cyborg","repo_path":"~/git/Replikanti/flat-cyborg","base_ref":"97b5de6206e2de2310fe7be7c4d681cb81de5dc3","class":"doc-audit","timeout_s":420,"source":"three planted doc-vs-code drifts in CLAUDE.md (fake source file, broken doc reference, wrong command)"}
